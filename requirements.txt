@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy
+requests
+matplotlib>=3.7
+pstyle @ git+https://github.com/KRoT55/pstyle
+pytest
