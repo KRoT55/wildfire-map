@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 
 from . import analysis as A
 from . import config as cfg
@@ -31,6 +32,7 @@ def main(argv=None) -> None:
     ap.add_argument("--download", action="store_true")
     ap.add_argument("--no-readme", action="store_true")
     a = ap.parse_args(argv)
+    print("wildfire-map · made by KRoT55 · github.com/KRoT55", file=sys.stderr)
     if a.download:
         missing = data.download()
         if missing:
